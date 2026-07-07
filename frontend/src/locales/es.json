@@ -1,0 +1,50 @@
+{
+  "brand": "Party Expert",
+  "nav": {
+    "home": "Inicio",
+    "shop": "Tienda",
+    "cart": "Carrito",
+    "search_placeholder": "Buscar globos, decoraciones, adornos..."
+  },
+  "home": {
+    "hero_title": "Todo lo que necesitas para celebrar",
+    "hero_subtitle": "Globos, decoraciones y artículos de fiesta para niños y adultos.",
+    "shop_now": "Comprar ahora",
+    "browse_categories": "Ver categorías",
+    "featured": "Productos destacados"
+  },
+  "categories": {
+    "title": "Categorías"
+  },
+  "product": {
+    "add_to_cart": "Añadir al carrito",
+    "in_stock": "En stock",
+    "out_of_stock": "Agotado",
+    "back_to_shop": "Volver a la tienda",
+    "description": "Descripción",
+    "quantity": "Cantidad"
+  },
+  "collection": {
+    "products": "productos",
+    "no_products": "No se encontraron productos en esta colección.",
+    "all_products": "Todos los productos"
+  },
+  "cart": {
+    "title": "Tu carrito",
+    "empty": "Tu carrito está vacío.",
+    "continue_shopping": "Seguir comprando",
+    "product": "Producto",
+    "price": "Precio",
+    "quantity": "Cantidad",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "remove": "Eliminar",
+    "clear": "Vaciar carrito",
+    "checkout": "Pagar",
+    "checkout_disabled": "El pago estará disponible pronto"
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados.",
+    "tagline": "Hacemos que cada celebración sea inolvidable."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "brand": "Party Expert",
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "cart": "Cart",
+    "search_placeholder": "Search balloons, toppers, decorations..."
+  },
+  "home": {
+    "hero_title": "Everything you need to celebrate",
+    "hero_subtitle": "Balloons, decorations and party supplies for kids and adults.",
+    "shop_now": "Shop now",
+    "browse_categories": "Browse categories",
+    "featured": "Featured products"
+  },
+  "categories": {
+    "title": "Categories"
+  },
+  "product": {
+    "add_to_cart": "Add to cart",
+    "in_stock": "In stock",
+    "out_of_stock": "Out of stock",
+    "back_to_shop": "Back to shop",
+    "description": "Description",
+    "quantity": "Quantity"
+  },
+  "collection": {
+    "products": "products",
+    "no_products": "No products found in this collection.",
+    "all_products": "All products"
+  },
+  "cart": {
+    "title": "Your cart",
+    "empty": "Your cart is empty.",
+    "continue_shopping": "Continue shopping",
+    "product": "Product",
+    "price": "Price",
+    "quantity": "Quantity",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "remove": "Remove",
+    "clear": "Clear cart",
+    "checkout": "Checkout",
+    "checkout_disabled": "Checkout is coming soon"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "tagline": "Making every celebration unforgettable."
+  }
+}

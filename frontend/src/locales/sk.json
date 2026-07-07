@@ -1,0 +1,50 @@
+{
+  "brand": "Party Expert",
+  "nav": {
+    "home": "Domov",
+    "shop": "Obchod",
+    "cart": "Košík",
+    "search_placeholder": "Hľadať balóny, ozdoby, dekorácie..."
+  },
+  "home": {
+    "hero_title": "Všetko, čo potrebujete na oslavu",
+    "hero_subtitle": "Balóny, dekorácie a párty potreby pre deti aj dospelých.",
+    "shop_now": "Nakupovať",
+    "browse_categories": "Prehliadať kategórie",
+    "featured": "Odporúčané produkty"
+  },
+  "categories": {
+    "title": "Kategórie"
+  },
+  "product": {
+    "add_to_cart": "Pridať do košíka",
+    "in_stock": "Skladom",
+    "out_of_stock": "Nie je skladom",
+    "back_to_shop": "Späť do obchodu",
+    "description": "Popis",
+    "quantity": "Množstvo"
+  },
+  "collection": {
+    "products": "produktov",
+    "no_products": "V tejto kolekcii sa nenašli žiadne produkty.",
+    "all_products": "Všetky produkty"
+  },
+  "cart": {
+    "title": "Váš košík",
+    "empty": "Váš košík je prázdny.",
+    "continue_shopping": "Pokračovať v nákupe",
+    "product": "Produkt",
+    "price": "Cena",
+    "quantity": "Množstvo",
+    "total": "Spolu",
+    "subtotal": "Medzisúčet",
+    "remove": "Odstrániť",
+    "clear": "Vyprázdniť košík",
+    "checkout": "Objednať",
+    "checkout_disabled": "Objednávka bude čoskoro dostupná"
+  },
+  "footer": {
+    "rights": "Všetky práva vyhradené.",
+    "tagline": "Robíme každú oslavu nezabudnuteľnou."
+  }
+}
